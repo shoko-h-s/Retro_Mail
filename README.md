@@ -3,7 +3,7 @@
 21XX年・荒廃が進む世界に残された、ちょっとしたレトロ端末風のメールシミュレーターです。  
 Pythonの学習で作ったシンプルなメールシミュレーターの仕組みをベースに、Geminiと壁打ちしながら [Streamlit](https://streamlit.io/) でブラウザから触れる小さなWebアプリとして仕上げました。
 
-- [🌐 **Webアプリ**](https://shoko-h-s-retro-mail-app-btye4m.streamlit.app/)
+- [🌐 **Webアプリ**](https://shoko-h-s-ruin-relay-terminal.streamlit.app/)
 - 📝 **開発の裏話やこだわり（note公開後にURLを貼る）**
 
 ## 📡 端末概要
